@@ -2,10 +2,12 @@ import React, { useEffect } from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useAuthStore } from '../src/stores/authStore';
+import { useSettingsStore } from '../src/stores/settingsStore';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
 
 export default function RootLayout() {
   const { isLoading, checkAuth } = useAuthStore();
+  const { loadSettings } = useSettingsStore();
 
   useEffect(() => {
     checkAuth();
