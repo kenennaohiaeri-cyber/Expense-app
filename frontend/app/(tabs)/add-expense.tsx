@@ -125,7 +125,7 @@ export default function AddExpenseScreen() {
               <View style={styles.amountSection}>
                 <Text style={styles.amountLabel}>Amount</Text>
                 <View style={styles.amountInputContainer}>
-                  <Text style={styles.currencySymbol}>$</Text>
+                  <Text style={styles.currencySymbol}>{currency.symbol}</Text>
                   <TextInput
                     style={styles.amountInput}
                     placeholder="0.00"
