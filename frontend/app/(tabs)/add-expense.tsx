@@ -150,7 +150,7 @@ export default function AddExpenseScreen() {
                     {categories.map((cat) => (
                       <Picker.Item
                         key={cat.id}
-                        label={`${cat.name} (Budget: $${cat.budget.toLocaleString()})`}
+                        label={`${cat.name} (Budget: ${formatAmount(cat.budget)})`}
                         value={cat.id}
                         color={Platform.OS === 'ios' ? '#F8FAFC' : '#000'}
                       />
