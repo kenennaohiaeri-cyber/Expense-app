@@ -11,6 +11,7 @@ export default function RootLayout() {
 
   useEffect(() => {
     checkAuth();
+    loadSettings();
   }, []);
 
   if (isLoading) {
