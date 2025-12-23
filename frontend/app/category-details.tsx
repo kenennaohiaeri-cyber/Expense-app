@@ -71,7 +71,7 @@ export default function CategoryDetailsScreen() {
     <View style={styles.expenseCard}>
       <View style={styles.expenseHeader}>
         <View style={styles.expenseAmount}>
-          <Text style={styles.currencySymbol}>$</Text>
+          <Text style={styles.currencySymbol}>{currency.symbol}</Text>
           <Text style={styles.amountText}>
             {item.amount.toLocaleString('en-US', { minimumFractionDigits: 2 })}
           </Text>
