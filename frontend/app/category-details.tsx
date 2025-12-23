@@ -119,14 +119,14 @@ export default function CategoryDetailsScreen() {
           <View style={styles.statItem}>
             <Text style={styles.statLabel}>Budget</Text>
             <Text style={styles.statValue}>
-              ${budgetNum.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              {formatAmount(budgetNum)}
             </Text>
           </View>
           <View style={styles.statDivider} />
           <View style={styles.statItem}>
             <Text style={styles.statLabel}>Spent</Text>
             <Text style={[styles.statValue, isOverBudget && styles.overBudgetText]}>
-              ${spentNum.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              {formatAmount(spentNum)}
             </Text>
           </View>
           <View style={styles.statDivider} />
@@ -138,7 +138,7 @@ export default function CategoryDetailsScreen() {
                 remaining >= 0 ? styles.positiveText : styles.overBudgetText,
               ]}
             >
-              ${Math.abs(remaining).toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              {formatAmount(Math.abs(remaining))}
               {remaining < 0 && ' over'}
             </Text>
           </View>
