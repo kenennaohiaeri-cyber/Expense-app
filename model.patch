@@ -1,0 +1,18 @@
+diff --git a/frontend/app/_layout.tsx b/frontend/app/_layout.tsx
+index a6c618a..ffbae23 100644
+--- a/frontend/app/_layout.tsx
++++ b/frontend/app/_layout.tsx
+@@ -43,6 +43,13 @@ export default function RootLayout() {
+             headerTintColor: '#fff',
+           }}
+         />
++        <Stack.Screen
++          name="settings"
++          options={{
++            presentation: 'modal',
++            headerShown: false,
++          }}
++        />
+       </Stack>
+     </>
+   );
