@@ -113,7 +113,7 @@ export default function BudgetSetupScreen() {
         <View style={styles.categoryText}>
           <Text style={styles.categoryName}>{item.name}</Text>
           <Text style={styles.categoryBudget}>
-            Budget: ${item.budget.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+            Budget: {formatAmount(item.budget)}
           </Text>
         </View>
       </View>
