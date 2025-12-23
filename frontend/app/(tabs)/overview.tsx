@@ -167,7 +167,7 @@ export default function OverviewScreen() {
             <View style={styles.summaryItem}>
               <Text style={styles.summaryLabel}>Total Budget</Text>
               <Text style={styles.summaryValue}>
-                ${getTotalBudget().toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                {formatAmount(getTotalBudget())}
               </Text>
             </View>
             <View style={styles.summaryDivider} />
