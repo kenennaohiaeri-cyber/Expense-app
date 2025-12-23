@@ -138,9 +138,14 @@ export default function BudgetSetupScreen() {
             <Text style={styles.title}>Budget Setup</Text>
             <Text style={styles.welcomeText}>Hello, {user?.name}</Text>
           </View>
-          <TouchableOpacity style={styles.logoutButton} onPress={logout}>
-            <Ionicons name="log-out-outline" size={24} color="#EF4444" />
-          </TouchableOpacity>
+          <View style={styles.headerButtons}>
+            <TouchableOpacity style={styles.headerButton} onPress={() => router.push('/settings')}>
+              <Ionicons name="settings-outline" size={24} color="#94A3B8" />
+            </TouchableOpacity>
+            <TouchableOpacity style={styles.headerButton} onPress={logout}>
+              <Ionicons name="log-out-outline" size={24} color="#EF4444" />
+            </TouchableOpacity>
+          </View>
         </View>
 
         {/* Add Category Form */}
