@@ -16,7 +16,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { getCategories, createCategory, deleteCategory, Category } from '../../src/api/api';
 import { useAuthStore } from '../../src/stores/authStore';
-import { useFocusEffect } from 'expo-router';
+import { useSettingsStore } from '../../src/stores/settingsStore';
+import { useFocusEffect, useRouter } from 'expo-router';
 
 export default function BudgetSetupScreen() {
   const [categories, setCategories] = useState<Category[]>([]);
