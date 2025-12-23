@@ -10,6 +10,7 @@ import {
 import { useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { getExpensesByCategory, Expense } from '../src/api/api';
+import { useSettingsStore } from '../src/stores/settingsStore';
 
 export default function CategoryDetailsScreen() {
   const { categoryId, categoryName, budget, totalSpent } = useLocalSearchParams<{
@@ -22,6 +23,7 @@ export default function CategoryDetailsScreen() {
   const [expenses, setExpenses] = useState<Expense[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
+  const { currency, formatAmount } = useSettingsStore();
 
   const fetchExpenses = async () => {
     if (!categoryId) return;
