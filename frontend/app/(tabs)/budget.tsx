@@ -27,6 +27,8 @@ export default function BudgetSetupScreen() {
   const [refreshing, setRefreshing] = useState(false);
   const [saving, setSaving] = useState(false);
   const { user, logout } = useAuthStore();
+  const { currency, formatAmount } = useSettingsStore();
+  const router = useRouter();
 
   const fetchCategories = async () => {
     try {
