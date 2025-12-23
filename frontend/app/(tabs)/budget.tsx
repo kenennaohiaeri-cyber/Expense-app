@@ -163,7 +163,7 @@ export default function BudgetSetupScreen() {
               />
             </View>
             <View style={[styles.inputWrapper, styles.budgetInput]}>
-              <Text style={styles.inputLabel}>Budget ($)</Text>
+              <Text style={styles.inputLabel}>Budget ({currency.symbol})</Text>
               <TextInput
                 style={styles.input}
                 placeholder="0.00"
