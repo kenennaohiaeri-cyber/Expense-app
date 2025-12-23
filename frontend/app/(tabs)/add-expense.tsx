@@ -15,6 +15,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { Picker } from '@react-native-picker/picker';
 import { getCategories, createExpense, Category } from '../../src/api/api';
+import { useSettingsStore } from '../../src/stores/settingsStore';
 import { useFocusEffect, useRouter } from 'expo-router';
 
 export default function AddExpenseScreen() {
@@ -24,6 +25,7 @@ export default function AddExpenseScreen() {
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const router = useRouter();
+  const { currency, formatAmount } = useSettingsStore();
 
   const fetchCategories = async () => {
     try {
