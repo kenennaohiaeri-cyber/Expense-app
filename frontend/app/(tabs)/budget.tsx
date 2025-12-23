@@ -255,6 +255,14 @@ const styles = StyleSheet.create({
   logoutButton: {
     padding: 8,
   },
+  headerButtons: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  headerButton: {
+    padding: 8,
+  },
   formCard: {
     backgroundColor: '#1E293B',
     marginHorizontal: 20,
