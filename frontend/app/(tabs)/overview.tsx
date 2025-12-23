@@ -92,13 +92,13 @@ export default function OverviewScreen() {
           <View style={styles.amountItem}>
             <Text style={styles.amountLabel}>Budget</Text>
             <Text style={styles.amountValue}>
-              ${item.budget.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              {formatAmount(item.budget)}
             </Text>
           </View>
           <View style={styles.amountItem}>
             <Text style={styles.amountLabel}>Spent</Text>
             <Text style={[styles.amountValue, isOverBudget && styles.overBudgetText]}>
-              ${item.total_spent.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              {formatAmount(item.total_spent)}
             </Text>
           </View>
         </View>
