@@ -179,7 +179,7 @@ export default function OverviewScreen() {
                   getTotalSpent() > getTotalBudget() && styles.overBudgetText,
                 ]}
               >
-                ${getTotalSpent().toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                {formatAmount(getTotalSpent())}
               </Text>
             </View>
           </View>
