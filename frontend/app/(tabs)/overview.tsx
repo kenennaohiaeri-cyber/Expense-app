@@ -11,6 +11,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { getOverview, OverviewItem } from '../../src/api/api';
+import { useSettingsStore } from '../../src/stores/settingsStore';
 import { useFocusEffect, useRouter } from 'expo-router';
 
 export default function OverviewScreen() {
@@ -18,6 +19,7 @@ export default function OverviewScreen() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const router = useRouter();
+  const { formatAmount } = useSettingsStore();
 
   const fetchOverview = async () => {
     try {
