@@ -43,6 +43,13 @@ export default function RootLayout() {
             headerTintColor: '#fff',
           }}
         />
+        <Stack.Screen
+          name="settings"
+          options={{
+            presentation: 'modal',
+            headerShown: false,
+          }}
+        />
       </Stack>
     </>
   );
